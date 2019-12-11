@@ -14,3 +14,5 @@
 
 **5. Despliegue:** Las actividades que hace que un sistema de software esté disponible para su uso.
 * **Ejemplo:** Se tiene un juego que ya se esta distribuyendo, por tanto se espera que todas las funcionalidades del juego (mapas, carros, personajes, etc) que se muestran puedan ser usadas por los jugadores y que ninguna de estas genere un error en la partida.
+
+_ISO25000. (s.f.). ISO 25010. Recuperado 12 diciembre, 2019, de https://iso25000.com/index.php/normas-iso-25000/iso-25010?limit=3_
