@@ -1,13 +1,20 @@
+# Requisitos no funcionales
+
 ## Objetivo General
 Entender el concepto de requisito no funcional para posteriormente identificar y aplicar requisitos no funcionales en el desarrollo de un proyecto.
 
 ## Objetivos Específicos
-**1.** Comprender teóricamente que es un requisito no funcional
-**2.** Conocer diversos requisitos no funcionales
-**3.** Entender la aplicabilidad en el mundo real de los requisitos no funcionales.
-***
+**1.** Comprender teóricamente que es un requisito no funcional.
 
-# Requisitos no funcionales
+**2.** Conocer diversos requisitos no funcionales.
+
+**3.** Entender la aplicabilidad en el mundo real de los requisitos no funcionales.
+
+## Definición
+
+Los requisitos no funcionales especifican los criterios que debe cumplir un sistema para que este sea adecuado a la hora de usar. Definen propiedades y restricciones del sistema.
+
+## Ejemplos de requisitos no funcionales
 
 **1. Operabilidad:** Capacidad de un producto software para permitir al usuario manejarlo y controlarlo. [ISO 9126]
 * **Ejemplo:** Desarrollar un software con un buen Frontend que permita el usuario una buena navegabilidad, usando menús y botones y evitando los comandos. Usando la biblioteca **Vis.js** que permite la visualización dinámica basada en navegador. La biblioteca está diseñada para ser fácil de usar, manejar grandes cantidades de datos dinámicos y permitir la manipulación de los datos. Además de embellecer la vista con **Animate.less** que proporciona divertidas y funcionales animaciones convertidas sobre LESS para proyectos Bootstrap o **Animate.css** el cual brinda simples efectos de desplazamiento para el texto u otros elementos. Simplemente anima lo que quieras con CSS.
