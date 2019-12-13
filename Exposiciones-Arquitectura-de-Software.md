@@ -1,3 +1,12 @@
+## Objetivo General
+Entender el concepto de requisito no funcional para posteriormente identificar y aplicar requisitos no funcionales en el desarrollo de un proyecto.
+
+## Objetivos Específicos:
+**1.** Comprender teóricamente que es un requisito no funcional
+**2.** Conocer diversos requisitos no funcionales
+**3.** Entender la aplicabilidad en el mundo real de los requisitos no funcionales.
+***
+
 # Requisitos no funcionales
 
 **1. Operabilidad:** Capacidad de un producto software para permitir al usuario manejarlo y controlarlo. [ISO 9126]
