@@ -16,3 +16,16 @@
 * **Ejemplo:** Se tiene un juego que ya se esta distribuyendo, por tanto se espera que todas las funcionalidades del juego (mapas, carros, personajes, etc) que se muestran puedan ser usadas por los jugadores y que ninguna de estas genere un error en la partida.
 
 _ISO25000. (s.f.). ISO 25010. Recuperado 12 diciembre, 2019, de https://iso25000.com/index.php/normas-iso-25000/iso-25010?limit=3_
+
+**5. Seguridad o factor de seguridad:** Busca hacer que el software desarrollado pueda ser lo más seguro posible, esto no implica que sea 100% invulnerable pero sí que se invierten los recursos justos.(Ejemplo del agua)
+_http://www.dlsiis.fi.upm.es/docto_lsiis/Trabajos20052006/Diez.pdf_
+
+**Gestión de fallas:** Capacidad de identificar, seguir y solucionar fallas que se presenten en el sistema.
+
+**Open source:** Permite acceso por parte de otros desarrolladores a el código en caso de que se requiera realizar modificaciones al software
+
+**Capacidad de integración:** Capacidad de unir los diferentes componentes de una aplicación que por la arquitectura definida en el diseño después de ser desarrollados.
+
+**Soportabilidad:** Medida que nos indica que tan complejo resulta realizar soporte (Diagnostico y solución de problemas) después de que se realiza la distribución del software
+_[GOR06] GORTON, Ian. Essential Software Architectu_
+_re. Germany, Springer Verlag Berlin Heidelberg, 2006. ISBN 3-540-28713-2._
