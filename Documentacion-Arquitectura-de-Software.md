@@ -33,6 +33,11 @@ _Pmoinformatica. (s.f.-b). Test Driven Development (TDD): Desarrollo de software
 
 
 ***
+#Cuatro mas una vista
+
+
+![](https://jarroba.com/wp-content/uploads/2012/03/Kruchten.png)
+***
 # Estandares de nomenclatura
 
 Son un conjunto de normas para un lenguaje de programación específico y se recomiendan como buena práctica para facilitar la lectura del código y que este sea más entendible y mantenible.
